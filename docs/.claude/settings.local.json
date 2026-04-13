@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(mv automation/STRUCTURE.MD automation/STRUCTURE.md)",
+      "Bash(mv channels/STRUCTURE.MD channels/STRUCTURE.md)",
+      "Bash(mv concepts/STRUCTURE.MD concepts/STRUCTURE.md)",
+      "Bash(mv gateway/STRUCTURE.MD gateway/STRUCTURE.md)",
+      "Bash(mv gateway/security/STRUCTURE.MD gateway/security/STRUCTURE.md)"
+    ]
+  }
+}
