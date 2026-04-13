@@ -1,0 +1,2 @@
+# openclaw-docs-forAI
+这是一个经过整理添加了STRUCTURE.md的openclaw文档仓库，经过本人测试，本地AI助手可以方便地通过读取结构文件快速检索到零碎的技术文档，帮助用户方便地进行openclaw配置和开发
